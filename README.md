@@ -1,12 +1,26 @@
-<!--
-  AIMRAN-ai — GitHub Profile README
+!--
+  AIMRAN-ai — GitHub Profile README — v2 (fixed)
+  FIXES in v2:
+  - All tech icons are now HTML <img width="40" height="40"> in ONE line each.
+    The old markdown ![...](...svg) icons had no size, so GitHub rendered
+    them huge and stacked vertically. This fixes that.
+  - SciPy icon REMOVED — its jsdelivr file returns 403 (broken image).
+    Replaced with a SciPy badge.
+  - GitHub Stats + Top Languages cards REMOVED — github-readme-stats.vercel.app
+    returns 503 (service down), so those cards showed as broken images.
+    Replaced with github-profile-summary-cards (checked: all return 200).
+  - GitHub Activity tables replaced with HTML <img width="49%"> side-by-side,
+    so the cards no longer stack vertically on narrow screens.
   HOW TO USE:
   1. Create a NEW public repository on GitHub named exactly: AIMRAN-ai
      (same as your username — GitHub will then show this README on your profile page)
   2. Upload this README.md to that repo, plus all the images in this folder:
      aimran-brain-logo.png, ggccl-logo.png, bzu-logo.png, vu-logo.png
+     If you upload ONLY the README, the brain logo and the college/university
+     logos will show as broken images.
   3. That's it — your profile at https://github.com/AIMRAN-ai will show this page.
-  Do NOT rename the repo. Do NOT put this file in another repo if you want it on your profile.
+  NOTE: GitHub caches profile images. If you update this file and the old
+  version still shows, wait a few minutes and hard-refresh the page.
 -->
 
 <div align="center">
@@ -99,64 +113,76 @@
 
 ### 01 · Data Science & Machine Learning
 
-![Jupyter](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg)
-![Pandas](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg)
-![NumPy](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg)
-![Scikit Learn](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg)
-![Matplotlib](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg)
-![Plotly](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/plotly/plotly-original.svg)
-![PyTorch](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg)
-![TensorFlow](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg)
-![OpenCV](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg)
-![Anaconda](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg)
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="40" height="40" alt="Jupyter" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40" height="40" alt="Pandas" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="40" height="40" alt="Scikit Learn" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="40" height="40" alt="Matplotlib" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/plotly/plotly-original.svg" width="40" height="40" alt="Plotly" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="40" height="40" alt="PyTorch" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="40" height="40" alt="TensorFlow" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="40" height="40" alt="OpenCV" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" width="40" height="40" alt="Anaconda" />
+</p>
 
 ### 02 · Computational Physics
 
 ![Computational Physics](https://img.shields.io/badge/Computational_Physics-101B35?style=for-the-badge&logo=python&logoColor=00D4D8)
 ![Numerical Methods](https://img.shields.io/badge/Numerical_Methods-2878FF?style=for-the-badge&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-013243?style=for-the-badge&logo=scipy&logoColor=white)
 ![Data Analysis](https://img.shields.io/badge/Physics_Data_Analysis-00D4D8?style=for-the-badge&logo=jupyter&logoColor=101B35)
 ![Simulation](https://img.shields.io/badge/Simulation_%26_Modelling-8055E8?style=for-the-badge&logo=plotly&logoColor=white)
-![SciPy](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scipy/scipy-original.svg)
-![LaTeX](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg)
-![Matplotlib](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg)
-![NumPy](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg)
-![Jupyter](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg)
-![Python](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg)
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="40" height="40" alt="Matplotlib" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="40" height="40" alt="Jupyter" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg" width="40" height="40" alt="LaTeX" />
+</p>
 
 > **Physics I work with:** Classical Mechanics · Quantum Mechanics · Statistical Physics · Electronics & Digital Fundamentals · Numerical Simulation · Experimental Data Analysis
 
 ### 03 · Programming Languages
 
-![Python](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg)
-![C](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg)
-![C++](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg)
-![C#](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg)
-![Kotlin](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg)
-![TypeScript](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg)
-![JavaScript](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg)
-![HTML5](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg)
-![CSS3](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg)
-![Bash](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg)
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="40" height="40" alt="C" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="40" height="40" alt="C++" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="40" height="40" alt="C#" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" width="40" height="40" alt="Kotlin" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="40" height="40" alt="Bash" />
+</p>
 
 ### 04 · Tools & Platforms
 
-![Git](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg)
-![GitHub](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg)
-![VS Code](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg)
-![Jupyter](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg)
-![Anaconda](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg)
-![Android Studio](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg)
-![Linux](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg)
-![LaTeX](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg)
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40" alt="GitHub" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" height="40" alt="VS Code" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="40" height="40" alt="Jupyter" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" width="40" height="40" alt="Anaconda" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" width="40" height="40" alt="Android Studio" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40" height="40" alt="Linux" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg" width="40" height="40" alt="LaTeX" />
+</p>
 
 ### 05 · Databases & Data
 
 ![SQL](https://img.shields.io/badge/SQL-101B35?style=for-the-badge&logo=mysql&logoColor=00D4D8)
-![MySQL](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg)
-![PostgreSQL](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg)
-![SQLite](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg)
-![MongoDB](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg)
-![Pandas](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg)
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" height="40" alt="MySQL" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="40" height="40" alt="SQLite" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="40" height="40" alt="MongoDB" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40" height="40" alt="Pandas" />
+</p>
 
 ---
 
@@ -191,17 +217,15 @@
 
 ## GitHub Activity
 
-| **Contribution Streak** | **GitHub Statistics** |
-| :--- | :--- |
-| ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=AIMRAN-ai&theme=tokyonight) | ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AIMRAN-ai&show_icons=true&theme=tokyonight) |
-
-| **Top Languages** | **Developer Humor** |
-| :--- | :--- |
-| ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AIMRAN-ai&layout=compact&theme=tokyonight) | ![Jokes Card](https://readme-jokes.vercel.app/api?theme=tokyonight) |
-
-| **Contribution Summary** |
-| :--- |
-| ![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AIMRAN-ai&theme=tokyonight) |
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AIMRAN-ai&theme=tokyonight" width="49%" alt="Contribution Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AIMRAN-ai&theme=tokyonight" width="49%" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AIMRAN-ai&theme=tokyonight" width="49%" alt="Repos per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AIMRAN-ai&theme=tokyonight" width="49%" alt="Most Commit Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AIMRAN-ai&theme=tokyonight" width="100%" alt="Contribution Summary" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AIMRAN-ai&theme=tokyonight&utcOffset=5" width="49%" alt="Productive Time" />
+  <img src="https://readme-jokes.vercel.app/api?theme=tokyonight" width="49%" alt="Developer Humor" />
+</div>
 
 ---
 
