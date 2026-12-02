@@ -1,5 +1,5 @@
 !--
-  AIMRAN-ai — GitHub Profile README — v2 (fixed)
+  AIMRAN-ai — GitHub Profile README — v2 
   FIXES in v2:
   - All tech icons are now HTML <img width="40" height="40"> in ONE line each.
     The old markdown ![...](...svg) icons had no size, so GitHub rendered
