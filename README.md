@@ -1,27 +1,4 @@
-!--
-  AIMRAN-ai — GitHub Profile README — v2 
-  FIXES in v2:
-  - All tech icons are now HTML <img width="40" height="40"> in ONE line each.
-    The old markdown ![...](...svg) icons had no size, so GitHub rendered
-    them huge and stacked vertically. This fixes that.
-  - SciPy icon REMOVED — its jsdelivr file returns 403 (broken image).
-    Replaced with a SciPy badge.
-  - GitHub Stats + Top Languages cards REMOVED — github-readme-stats.vercel.app
-    returns 503 (service down), so those cards showed as broken images.
-    Replaced with github-profile-summary-cards (checked: all return 200).
-  - GitHub Activity tables replaced with HTML <img width="49%"> side-by-side,
-    so the cards no longer stack vertically on narrow screens.
-  HOW TO USE:
-  1. Create a NEW public repository on GitHub named exactly: AIMRAN-ai
-     (same as your username — GitHub will then show this README on your profile page)
-  2. Upload this README.md to that repo, plus all the images in this folder:
-     aimran-brain-logo.png, ggccl-logo.png, bzu-logo.png, vu-logo.png
-     If you upload ONLY the README, the brain logo and the college/university
-     logos will show as broken images.
-  3. That's it — your profile at https://github.com/AIMRAN-ai will show this page.
-  NOTE: GitHub caches profile images. If you update this file and the old
-  version still shows, wait a few minutes and hard-refresh the page.
--->
+
 
 <div align="center">
 
