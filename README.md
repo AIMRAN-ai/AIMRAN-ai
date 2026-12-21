@@ -41,12 +41,11 @@
 │  Abdullah Imran
 │
 ├─$ education
-│  BS Physics (2024–2028)
+│  BS Physics
 │  Govt. Graduate College Civil Lines, Multan
 │  Bahauddin Zakariya University (BZU)
-│  CGPA: 3.21 / 4.00
 │
-│  BS Data Science (2024–2028)
+│  BS Data Science
 │  Virtual University of Pakistan, Lahore
 │
 ├─$ focus
@@ -59,12 +58,12 @@
 
 ### About Me
 
-- 🎓 **BS Physics student** — Govt. Graduate College Civil Lines, Multan (BZU), Session 2024–2028
-- 🎓 **BS Data Science student** — Virtual University of Pakistan, Lahore, Session 2024–2028
+- 🎓 **BS Physics student** — Govt. Graduate College Civil Lines, Multan (BZU)
+- 🎓 **BS Data Science student** — Virtual University of Pakistan, Lahore
 - 📊 **Data Science learner & builder** — Python, SQL, Machine Learning, LLMs, and daily research analysis
 - ⚛️ **Computational Physics** — using code to model, simulate, and analyse physics: numerical methods, data analysis for experiments, plots and simulations
 - 🧠 **Creator of Abdullah Data Science Wala** — a Facebook page sharing Data Science, AI models, frameworks, and scientific research in simple, daily posts
-- 🎯 **Next goal:** Funded Master's in Computer Science / Data Science — Fall 2028
+- 🎯 **Next goal:** Funded Master's in Computer Science / Data Science
 - 📍 Multan, Punjab, Pakistan
 
 ### Currently
@@ -79,10 +78,10 @@
 
 ## Education
 
-| Logo | Degree | Institution | Session |
-| :---: | :--- | :--- | :---: |
-| <img src="ggccl-logo.png" alt="Govt. Graduate College Civil Lines, Multan" width="90" /> <img src="bzu-logo.png" alt="Bahauddin Zakariya University" width="90" /> | **BS Physics**<br>CGPA: 3.21 / 4.00 | **Govt. Graduate College Civil Lines, Multan**<br>Affiliated with **Bahauddin Zakariya University (BZU), Multan** | 2024–2028 |
-| <img src="vu-logo.png" alt="Virtual University of Pakistan" width="110" /> | **BS Data Science** | **Virtual University of Pakistan, Lahore** | 2024–2028 |
+| Logo | Degree | Institution |
+| :---: | :--- | :--- |
+| <img src="ggccl-logo.png" alt="Govt. Graduate College Civil Lines, Multan" width="90" /> <img src="bzu-logo.png" alt="Bahauddin Zakariya University" width="90" /> | **BS Physics** | **Govt. Graduate College Civil Lines, Multan**<br>Affiliated with **Bahauddin Zakariya University (BZU), Multan** |
+| <img src="vu-logo.png" alt="Virtual University of Pakistan" width="110" /> | **BS Data Science** | **Virtual University of Pakistan, Lahore** |
 
 ---
 
@@ -188,7 +187,7 @@
 ```
 
 [![Daily Learning — Abdullah Data Science Wala](https://img.shields.io/badge/DAILY_LEARNING-Data_Science_%26_AI-101B35?style=for-the-badge&logo=facebook&logoColor=00D4D8)](https://www.facebook.com/profile.php?id=61589807137031)
-[![Goal — Funded Master's 2028](https://img.shields.io/badge/GOAL-Funded_Master's_CS_%2F_Data_Science_2028-2878FF?style=for-the-badge&logo=graduationcap&logoColor=white)](https://github.com/AIMRAN-ai)
+[![Goal — Funded Master's](https://img.shields.io/badge/GOAL-Funded_Master's_CS_%2F_Data_Science-2878FF?style=for-the-badge&logo=graduationcap&logoColor=white)](https://github.com/AIMRAN-ai)
 
 ---
 
@@ -212,7 +211,7 @@
 
 **Abdullah Imran — AIMRAN-ai**
 
-`BS Physics (BZU) · BS Data Science (Virtual University of Pakistan) · Session 2024–2028`
+`BS Physics (BZU) · BS Data Science (Virtual University of Pakistan)`
 
 📧 infotecai.1121@gmail.com · 💻 [github.com/AIMRAN-ai](https://github.com/AIMRAN-ai) · 📘 [Abdullah Data Science Wala](https://www.facebook.com/profile.php?id=61589807137031) · 📊 [Kaggle](https://www.kaggle.com/abdullahimran762) · 💼 [LinkedIn](https://www.linkedin.com/in/abdullah-imran)
 
