@@ -193,6 +193,12 @@
 
 ## GitHub Activity
 
+<p align="center">
+  <a href="https://github.com/AIMRAN-ai?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="72" alt="YOLO achievement" /></a><br />
+  <a href="https://github.com/AIMRAN-ai?tab=achievements">View all GitHub achievements</a>
+</p>
+
+
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=AIMRAN-ai&theme=tokyonight" width="49%" alt="Contribution Streak" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AIMRAN-ai&theme=tokyonight" width="49%" alt="GitHub Stats" />
